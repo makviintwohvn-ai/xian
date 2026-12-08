@@ -1,0 +1,88 @@
+body {
+    background: radial-gradient(circle, rgb(9, 9, 100),rgb(18, 27, 81), rgb(41, 4, 39));
+    font-family: 'Times New Roman', Times, serif;
+    text-align:center;
+    padding: 20px;
+    color:rgb(240, 255, 249);
+    font-family:'Times New Roman', Times, serif;
+}
+
+.snow {
+    position: fixed;
+    top: -10px;
+    width: 10px;
+    height: 5px;
+    left: 0;
+    background: transparent;
+    pointer-events: none;
+    z-index: 999;
+    animation: down 12s linear infinite;
+}
+
+.snow::after{
+    width: 15px;
+    height: 15px;
+    content: "❄";
+    color:transparent;
+    font-size: 10px;
+    text-shadow:
+        50px 20px   white,  50px 120px   white,  250px 60px   white,
+        350px 180px white,  450px 40px   white,   550px 140px white,
+        650px 80px  white,  750px 200px  white,  850px 30px   white,
+        950px 160px white, 1050px 90px   white,  1150px 190px white,
+        1250px 50px white, 1350px 130px  white, 1450px 70px   white,
+        100px 400px white, 300px 500px   white,  500px 350px  white,
+        700px 550px white, 900px 450px   white,  1100px 380px white,
+        1300px 520px white;
+}
+
+@keyframes down {
+    to { transform: translateY(110vh); }
+}
+ 
+audio {
+    width: 300px;
+    height: 40px;
+    padding-top: 15px;
+}
+.card {
+    background-color:rgb(37, 26, 97);
+    width:400px;
+    margin-left: 650px;
+    margin-top: 150px;
+    border-radius:10px;
+    box-shadow: 12px 15px 40px rgba(0,0,0,0.5);
+}
+#now {
+    
+    font-size: 20px;
+    font-weight: bold;
+    margin: 15px 0;
+    color:rgb(240, 255, 249);
+}
+#details p { 
+    margin: 6px; 
+}
+#total { 
+    color: rgb(240, 255, 249);
+    display: none;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    text-align: left;
+}
+    
+li { 
+    padding: 6px;
+    border-bottom: 1px solid #ddd;
+}
+    
+button { 
+    background-color: rgb(22, 253, 253);
+    padding: 10px 24px; 
+    font-size: 16px; 
+    cursor: pointer;
+    margin-top: 10px; 
+}

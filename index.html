@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+  <meta charset="UTF-8">
+  <title>Playlist</title>
+  <link rel="stylesheet" href="algoritmb2.css">
+</head>
+<body>
+  
+  <div class="card">
+    <div class="snow"></div>
+    <h2>Happy new year PL</h2>
+    <div id="now"></div>
+    <div id="details"></div>
+
+    <audio id="playerr" controls></audio>
+    <p id="error"></p>
+    <button onclick="prevSong()">Prev</button>
+    <button onclick="nextSong()">Next</button>
+    <p id="total"></p>
+    <h3>Жагсаалт</h3>
+    <ul id="list"></ul>
+  </div>
+
+  <script>
+    // 
+    const playlist = [
+      { name: "Saffron Bane ft. Jezel - Duudlaga", seconds: 0, file:"Untitled.mp3"},
+      { name: "Jingle Bells", seconds: 0, file:"jingle.mp3"},
+      { name: "Tsetse ft. Nene - 2", seconds: 0, file:"nene.mp4"},
+      { name: "Rihanna - Diamonds", seconds: 0, file:"rihanna - diamonds.mp4"},
+      { name: "ABBA - Happy New Year", seconds: 0, file:"VideoDownloader-[e04284a16ba947a7,715,,,].exe"},
+    ];
+
+    // let: одоо тоглож буй дууны дугаар өөрчлөгдөнө
+    let currentIndex = 0;
+    const player=document.getElementById("playerr");
+
+    // Секундийг "м:сс" хэлбэрт хөрвүүлнэ
+    function formatTime(totalSeconds) {
+      const minutes = Math.floor(totalSeconds / 60);
+      const seconds = totalSeconds % 60;
+      return minutes + ":" + (seconds < 10 ? "0" + seconds : seconds);
+    }
+
+    // for in ashglaj odogin duug haruulna
+    function showSong(index) {
+      const song = playlist[index];
+      const labels = { name: "Нэр", seconds: "Хугацаа" };
+
+      document.getElementById("now").textContent = (index + 1) + ". " + song.name;
+
+      let html = "";
+      for (const key in song) {
+        if (!(key in labels)) continue;
+        let value = song[key];
+        if (key === "seconds") {
+          value = formatTime(value);
+        }
+        html += "<p>" + labels[key] + ": " + value + "</p>";
+      }
+      document.getElementById("details").innerHTML = html;
+    }
+
+    //for ashiglan duunii jagsaalt haruulna
+    function renderList() {
+      const list = document.getElementById("list");
+      list.innerHTML = "";
+      for (let i = 0; i < playlist.length; i++) {
+        const li = document.createElement("li");
+        li.textContent = (i + 1) + ". " + playlist[i].name + " (" + formatTime(playlist[i].seconds) + ")";
+        li.style.cursor = "pointer";
+        li.onclick = function () { playSong(i); };
+        list.appendChild(li);
+      }
+    }
+
+    // for of ashiglaj duunii niit hugatsaag tootsolno 
+    function showTotal() {
+      let total = 0;
+      for (const song of playlist) {
+        total += song.seconds;
+      }
+      document.getElementById("total").textContent = "Нийт хугацаа: " + formatTime(total);
+    }
+
+    // togloj bui duug todrulna bolgono
+    function highlightCurrent() {
+      document.querySelectorAll("#list li").forEach(function (li, i) {
+        li.style.fontWeight = (i === currentIndex) ? "bold" : "normal";
+      });
+    }
+
+    // next darhin bl daraagin duuru shiljine 
+   function playSong(index) {
+   currentIndex = index;
+   document.getElementById("error").textContent = "";
+   player.src = playlist[currentIndex].file;
+   player.play();
+   showSong(currentIndex);
+   highlightCurrent();
+}
+
+function nextSong() {
+  playSong((currentIndex + 1) % playlist.length);
+}
+
+function prevSong() {
+  playSong((currentIndex - 1 + playlist.length) % playlist.length);
+}
+    // huudas negdh anhni tuluv
+    showSong(currentIndex);
+    renderList();
+    showTotal();
+    highlightCurrent();
+  </script>
+</body>
+</html>
