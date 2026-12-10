@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mennt</title>
+    <link rel="stylesheet" href="12.css">
+</head>
+<h1 class="marquee"> q or w </h1>
+
+<body style="margin: 0 auto;">
+    <div style="width: 100%; background-image: url(.vscode/tvi.jpg); height: 300px;">
+        <img src=".vscode/bar.jpg" class="car3" id="car1">
+        <img src=".vscode/nar.jpg" class="car4" id="car2">
+    </div>
+    <input type="text" id="command" onkeydown="uralda(event) ">
+</body>
+<script>
+    let car1= document.getElementById ("car1");
+    let car2= document.getElementById("car2");
+    let go1=0;
+    let go2=0;
+    function reset() {
+        go1=0;
+        go2=0;
+        car1.style.marginLeft=go1+"px";
+        car2.style.marginLeft=go2+"px";
+    }
+    function uralda(event) {
+        if (event.key == "w"){
+            go1 +=50;
+            car1.style.marginLeft=go1+"px";
+        } else if (event.key =="q") {
+            go2 +=50;
+            car2.style.marginLeft=go2+"px";
+        }
+        if(go1 > 1800) {
+            alert("Car 1 wins!");
+            reset();
+        } else if (go2 >= 1800) {
+            alert("Car 2 wins!");
+            reset();
+        }
+    }
+</script>
+</html>
