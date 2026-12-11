@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Shoo hay</title>
+</head>
+<body>
+    <div>
+        <img src="shoo1.jpg" id="zurag" style="width: 200px;height: 200px;">
+        <h1 id="niilber"></h1>
+        <div id="onoog" style="border: 2px;"></div>
+        <button id="shoo1" onclick="shoo1()">shoo 1 toglogch 1</button>
+    </div>
+
+    <div> 
+        <img src="shoo1.jpg" id="zurag2" style="width: 200px;height: 200px;">
+        <h1 id="niilber2"></h1>
+        <div id="onoog2" style="border: 2px;"></div>
+        <button id="shoo2" onclick="shoo2()">shoo 2 toglogch 2</button>
+    </div>
+
+    <script>
+        let tovch1 = document.getElementById("shoo1");
+        let zurag1 = document.getElementById("zurag");
+        let onooharuulah = document.getElementById("onoog"); 
+        let darahtoo = 0;
+        let onoo1 = 0;
+
+        function shoo1() {
+            let too = Math.floor(Math.random() * 6) + 1;
+            zurag1.src = "shoo" + too + ".jpg";
+            onoo1 = onoo1 + too;
+            onooharuulah.textContent = "onoo " + onoo1;
+
+            darahtoo += 1;
+            if (darahtoo == 3) {
+                tovch1.disabled = true;;
+            }
+        }
+
+  
+        let tovch2 = document.getElementById("shoo2");
+        let zurag2 = document.getElementById("zurag2");
+        let onooharuulah2 = document.getElementById("onoog2");
+        let darahtoo2 = 0;
+        let onoo2 = 0;
+
+        function shoo2() {
+            let too2 = Math.floor(Math.random() * 6) + 1;
+            zurag2.src = "shoo" + too2 + ".jpg";
+            onoo2 = onoo2 + too2;
+            onooharuulah2.textContent = "onoo " + onoo2;
+
+            darahtoo2 += 1;
+            if (darahtoo2 == 3) {
+                tovch2.disabled = true;
+            }
+        }
+
+     
+
+    </script>
+</body>
+</html>
