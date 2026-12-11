@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Төрсөн өдрийн мэнд хүргэе!</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background-color: #f7d6e0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            overflow: hidden;
+        }
+
+        .card {
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            cursor: pointer;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            max-width: 350px;
+            width: 100%;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+        }
+
+        h1 {
+            color: #ff4d6d;
+            font-size: 2.2rem;
+            margin-bottom: 10px;
+        }
+
+        p {
+            color: #555;
+            font-size: 1.2rem;
+            margin-top: 0;
+        }
+
+        /* Бялууны дизайн - Дээд талын зайг 40px-ээс 80px болгож доошлууллаа */
+        .cake {
+            width: 120px;
+            height: 90px;
+            background: #ffb3c1;
+            border-radius: 10px 10px 0 0;
+            position: relative;
+            margin: 80px auto 20px auto; 
+            box-shadow: inset 0 -10px 0 #ff85a1;
+        }
+
+        .cake::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 25px;
+            background: #fff0f5;
+            border-radius: 10px 10px 10px 10px;
+            box-shadow: 0 5px 0 #ffe3e8;
+        }
+
+        /* Лааны дизайн */
+        .candle {
+            width: 10px;
+            height: 40px;
+            background: #4cc9f0;
+            position: absolute;
+            top: -40px;
+            left: 50%;
+            transform: translateX(-50%);
+            border-radius: 4px 4px 0 0;
+        }
+
+        .flame {
+            width: 14px;
+            height: 20px;
+            background: #ffbe0b;
+            border-radius: 50% 50% 20% 20%;
+            position: absolute;
+            top: -22px;
+            left: 50%;
+            transform: translateX(-50%);
+            animation: flicker 0.6s infinite alternate;
+            box-shadow: 0 0 10px #ffbe0b;
+            transition: opacity 0.3s ease; /* Унтрах үед зөөлөн алга болно */
+        }
+
+        /* Лаа унтарсан үеийн CSS класс */
+        .flame.off {
+            opacity: 0;
+            animation: none;
+            box-shadow: none;
+        }
+
+        /* Лааны дөл хөдлөх хөдөлгөөн */
+        @keyframes flicker {
+            0% { transform: translateX(-50%) scale(1); }
+            100% { transform: translateX(-50%) scale(1.1) skewX(5deg); }
+        }
+
+        .card:active {
+            transform: scale(0.98);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- onclick нэмж дарах үед лаа унтардаг функц ажиллуулж байна -->
+    <div class="card" onclick="toggleCandle()">
+        <h1>Today is your day brr</h1>
+        <p>Төрсөн өдрийн баярын мэнд хүргэе! 🎂✨</p>
+        <div class="cake">
+            <div class="candle">
+                <div id="candleFlame" class="flame"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Лаа унтраах JavaScript код -->
+    <script>
+        function toggleCandle() {
+            const flame = document.getElementById('candleFlame');
+            flame.classList.toggle('off');
+        }
+    </script>
+
+</body>
+</html>
