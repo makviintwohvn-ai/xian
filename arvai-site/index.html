@@ -1,0 +1,683 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Нүүр | ARVAI</title>
+    <meta name="description" content="ARVAI — өдөр тутмын хувцасны дэлгүүр">
+    <link rel="icon" type="image/x-icon" href="assets/img/favicon.ico">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link href="assets/css/style.css" rel="stylesheet">
+</head>
+<body>
+
+    <!-- 1. marquue -->
+    <div class="topstrip">
+        <div class="marquee">
+            <span>ARVAI Mongolia</span>
+            <span>New Brand</span>
+            <span>Cassual style </span>
+            <span>Old Money style </span>
+            <span>Bvh l zagvar only</span>
+            <span>ARVAI Mongolia</span>
+            <span>New Brand</span>
+            <span>ARVAI Mongolia</span>
+            <span>New Brand</span>
+            <span>Cassual style </span>
+            <span>Old Money style</span>
+            <span>ARVAI Mongolia</span>
+        </div>
+    </div>
+
+    <!-- 2. on sar -->
+    <div class="utilbar">
+        <div class="container-xl d-flex justify-content-between align-items-center flex-wrap gap-2">
+
+            <span>
+                <i class="bi bi-calendar3"></i> <span id="today"></span> ·
+                <i class="bi bi-clock"></i> <span id="clock"></span>
+            </span>
+
+            <span class="util-links">
+                <a href="contact.html">Холбоо барих</a>
+                <a href="branches.html">Салбарууд</a>
+                <a href="https://www.facebook.com/profile.php?id=61577259347179" target="_blank" rel="noopener" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+                <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                <a href="https://youtube.com" target="_blank" rel="noopener" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+            </span>
+
+        </div>
+    </div>
+
+    <!-- 3. Үндсэн цэс -->
+    <header class="mainnav">
+        <div class="container-xl d-flex align-items-center justify-content-between">
+
+            <a class="brand" href="index.html"><img src="assets/img/logo.png" alt="logo" width="38" height="38"> ARVAI</a>
+
+            <button class="menu-toggle d-lg-none" id="menuToggle" aria-label="Цэс"><i class="bi bi-list"></i></button>
+
+            <nav id="mainmenu">
+                <ul class="nav">
+
+                    <li class="nav-item"><a class="nav-link active" href="index.html">Нүүр</a></li>
+
+                    <li class="nav-item has-sub">
+                        <a class="nav-link" href="#">Дэлгүүр <i class="bi bi-chevron-down small"></i></a>
+                        <ul class="submenu">
+                            <li><a href="products.html">Бүх бараа</a></li>
+                            <li><a href="men.html">Эрэгтэй</a></li>
+                            <li><a href="women.html">Эмэгтэй</a></li>
+                            <li><a href="kids.html">Хүүхэд</a></li>
+                            <li><a href="accessories.html">Аксессуар</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item"><a class="nav-link" href="new.html">Шинэ</a></li>
+                    <li class="nav-item"><a class="nav-link" href="bestseller.html">Бестселлер</a></li>
+                    <li class="nav-item"><a class="nav-link" href="sale.html">Хямдрал</a></li>
+                    <li class="nav-item"><a class="nav-link" href="news.html">Мэдээ</a></li>
+
+                    <li class="nav-item has-sub">
+                        <a class="nav-link" href="#">Бидний тухай <i class="bi bi-chevron-down small"></i></a>
+                        <ul class="submenu">
+                            <li><a href="about.html">Танилцуулга</a></li>
+                            <li><a href="branches.html">Салбарууд</a></li>
+                            <li><a href="contact.html">Холбоо барих</a></li>
+                            <li><a href="media.html">Видео / Дуу</a></li>
+                        </ul>
+                    </li>
+
+                </ul>
+            </nav>
+
+            <div class="nav-icons">
+                <a href="products.html" aria-label="Хайх"><i class="bi bi-search"></i></a>
+                <a href="cart.html" class="cart-link" aria-label="Сагс"><i class="bi bi-bag"></i><span id="cartCount">0</span></a>
+                <a href="login.html" id="userLink" aria-label="Нэвтрэх"><i class="bi bi-person"></i> <span id="userName" class="d-none d-md-inline">Нэвтрэх</span></a>
+            </div>
+
+        </div>
+    </header>
+
+    <main>
+
+        <!-- 4. Баннер (hero) -->
+        <section class="hero">
+            <img src="assets/img/bckrnd.arvai.gif" alt="ARVAI хөдөлгөөнт баннер" class="hero-gif">
+            <div class="hero-overlay container-xl">
+                <div class="hero-left"><h3 class="display-5 reveal">Бид таны өдөр тутмын</h3></div>
+                <div class="hero-right"><h3 class="display-5 reveal">хувцаслалтыг хариуцна</h3></div>
+            </div>
+            <div class="hero-cta text-center">
+                <p class="lead mb-3">Бид <span id="typed" class="accent"></span></p>
+                <a href="products.html" class="btn btn-accent btn-lg">Дэлгүүр үзэх</a>
+            </div>
+        </section>
+
+        <!-- 5. Ангиллын дугуй дүрсүүд -->
+        <section class="catbar">
+            <div class="container-xl d-flex justify-content-center gap-4 gap-md-5 flex-wrap">
+                <a class="catdot" href="men.html"><span><img src="assets/img/cat-men.svg" alt="Эрэгтэй"></span>Эрэгтэй</a>
+                <a class="catdot" href="women.html"><span><img src="assets/img/cat-women.svg" alt="Эмэгтэй"></span>Эмэгтэй</a>
+                <a class="catdot" href="kids.html"><span><img src="assets/img/cat-kids.svg" alt="Хүүхэд"></span>Хүүхэд</a>
+                <a class="catdot" href="accessories.html"><span><img src="assets/img/cat-acc.svg" alt="Аксессуар"></span>Аксессуар</a>
+            </div>
+        </section>
+
+        <!-- 6. Манай бүтээгдэхүүн (3 таб) -->
+        <section class="container-xl py-5">
+            <h2 class="sec-title reveal">Манай бүтээгдэхүүн</h2>
+
+            <ul class="nav nav-pills tabs-pill justify-content-center mb-4" role="tablist">
+                <li class="nav-item"><button class="nav-link" data-bs-toggle="pill" data-bs-target="#t-feat" type="button">Онцлох</button></li>
+                <li class="nav-item"><button class="nav-link" data-bs-toggle="pill" data-bs-target="#t-new" type="button">Шинэ</button></li>
+                <li class="nav-item"><button class="nav-link active" data-bs-toggle="pill" data-bs-target="#t-best" type="button">Бестселлер</button></li>
+            </ul>
+
+            <div class="tab-content">
+
+                <!-- 6.1. Онцлох таб -->
+                <div class="tab-pane fade" id="t-feat">
+                    <div class="row g-3 g-lg-4">
+
+                        <!-- Хөдөлгөөнт Hoodie -->
+                        <div class="col-6 col-md-4 col-lg-3 reveal">
+                            <div class="pcard">
+                                <a href="product.html?id=3" class="pimg"><img src="assets/img/p3.svg" alt="Хөдөлгөөнт Hoodie" loading="lazy"></a>
+                                <div class="pbody">
+                                    <small class="text-muted">Эрэгтэй</small>
+                                    <h3><a href="product.html?id=3">Хөдөлгөөнт Hoodie</a></h3>
+                                    <div class="price">429’000₮ </div>
+                                    <div class="d-flex gap-2 mt-2">
+                                        <a class="btn btn-sm btn-outline-light flex-fill" href="product.html?id=3">Дэлгэрэнгүй</a>
+                                        <button class="btn btn-sm btn-accent" data-add="3" title="Сагсанд нэмэх"><i class="bi bi-bag-plus"></i></button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Oversize Hoodie — Сааралхавтгар -->
+                        <div class="col-6 col-md-4 col-lg-3 reveal">
+                            <div class="pcard">
+                                <a href="product.html?id=8" class="pimg"><span class="badge-new">ШИНЭ</span><img src="assets/img/p8.svg" alt="Oversize Hoodie — Сааралхавтгар" loading="lazy"></a>
+                                <div class="pbody">
+                                    <small class="text-muted">Эмэгтэй</small>
+                                    <h3><a href="product.html?id=8">Oversize Hoodie</a></h3>
+                                    <div class="price">259’000₮ </div>
+                                    <div class="d-flex gap-2 mt-2">
+                                        <a class="btn btn-sm btn-outline-light flex-fill" href="product.html?id=8">Дэлгэрэнгүй</a>
+                                        <button class="btn btn-sm btn-accent" data-add="8" title="Сагсанд нэмэх"><i class="bi bi-bag-plus"></i></button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Daily Tee — Хар -->
+                        <div class="col-6 col-md-4 col-lg-3 reveal">
+                            <div class="pcard">
+                                <a href="product.html?id=1" class="pimg"><span class="badge-new">ШИНЭ</span><img src="assets/img/p1.svg" alt="Daily Tee — Хар" loading="lazy"></a>
+                                <div class="pbody">
+                                    <small class="text-muted">Эрэгтэй</small>
+                                    <h3><a href="product.html?id=1">Daily Tee — Хар</a></h3>
+                                    <div class="price">99’000₮ </div>
+                                    <div class="d-flex gap-2 mt-2">
+                                        <a class="btn btn-sm btn-outline-light flex-fill" href="product.html?id=1">Дэлгэрэнгүй</a>
+                                        <button class="btn btn-sm btn-accent" data-add="1" title="Сагсанд нэмэх"><i class="bi bi-bag-plus"></i></button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Өдөр тутмын цүнх -->
+                        <div class="col-6 col-md-4 col-lg-3 reveal">
+                            <div class="pcard">
+                                <a href="product.html?id=16" class="pimg"><img src="assets/img/p16.svg" alt="Өдөр тутмын цүнх" loading="lazy"></a>
+                                <div class="pbody">
+                                    <small class="text-muted">Аксессуар</small>
+                                    <h3><a href="product.html?id=16">Өдөр тутмын цүнх</a></h3>
+                                    <div class="price">690’000₮ </div>
+                                    <div class="d-flex gap-2 mt-2">
+                                        <a class="btn btn-sm btn-outline-light flex-fill" href="product.html?id=16">Дэлгэрэнгүй</a>
+                                        <button class="btn btn-sm btn-accent" data-add="16" title="Сагсанд нэмэх"><i class="bi bi-bag-plus"></i></button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Хөнгөн Jacket — Улаан хүрэн -->
+                        <div class="col-6 col-md-4 col-lg-3 reveal">
+                            <div class="pcard">
+                                <a href="product.html?id=9" class="pimg"><span class="badge-sale">ХЯМДРАЛ</span><img src="assets/img/p9.svg" alt="Хөнгөн Jacket — Улаан хүрэн" loading="lazy"></a>
+                                <div class="pbody">
+                                    <small class="text-muted">Эмэгтэй</small>
+                                    <h3><a href="product.html?id=9">Хөнгөн Jacket — Улаан хүрэн</a></h3>
+                                    <div class="price">189’000₮ <s class="old">229’000₮</s></div>
+                                    <div class="d-flex gap-2 mt-2">
+                                        <a class="btn btn-sm btn-outline-light flex-fill" href="product.html?id=9">Дэлгэрэнгүй</a>
+                                        <button class="btn btn-sm btn-accent" data-add="9" title="Сагсанд нэмэх"><i class="bi bi-bag-plus"></i></button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Cargo өмд — Ногоон -->
+                        <div class="col-6 col-md-4 col-lg-3 reveal">
+                            <div class="pcard">
+                                <a href="product.html?id=5" class="pimg"><span class="badge-new">ШИНЭ</span><img src="assets/img/p5.svg" alt="Cargo өмд — Ногоон" loading="lazy"></a>
+                                <div class="pbody">
+                                    <small class="text-muted">Эрэгтэй</small>
+                                    <h3><a href="product.html?id=5">D өмд — Ногоон</a></h3>
+                                    <div class="price">199’000₮ </div>
+                                    <div class="d-flex gap-2 mt-2">
+                                        <a class="btn btn-sm btn-outline-light flex-fill" href="product.html?id=5">Дэлгэрэнгүй</a>
+                                        <button class="btn btn-sm btn-accent" data-add="5" title="Сагсанд нэмэх"><i class="bi bi-bag-plus"></i></button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Cap — Хар -->
+                        <div class="col-6 col-md-4 col-lg-3 reveal">
+                            <div class="pcard">
+                                <a href="product.html?id=14" class="pimg"><span class="badge-new">ШИНЭ</span><img src="assets/img/p14.svg" alt="Cap — Хар" loading="lazy"></a>
+                                <div class="pbody">
+                                    <small class="text-muted">Аксессуар</small>
+                                    <h3><a href="product.html?id=14">Хар малгай</a></h3>
+                                    <div class="price">290’000₮ </div>
+                                    <div class="d-flex gap-2 mt-2">
+                                        <a class="btn btn-sm btn-outline-light flex-fill" href="product.html?id=14">Дэлгэрэнгүй</a>
+                                        <button class="btn btn-sm btn-accent" data-add="14" title="Сагсанд нэмэх"><i class="bi bi-bag-plus"></i></button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Wide өмд — Хар -->
+                        <div class="col-6 col-md-4 col-lg-3 reveal">
+                            <div class="pcard">
+                                <a href="product.html?id=10" class="pimg"><img src="assets/img/p10.svg" alt="Wide өмд — Хар" loading="lazy"></a>
+                                <div class="pbody">
+                                    <small class="text-muted">Эмэгтэй</small>
+                                    <h3><a href="product.html?id=10">Wide өмд — Хар</a></h3>
+                                    <div class="price">95’900₮ </div>
+                                    <div class="d-flex gap-2 mt-2">
+                                        <a class="btn btn-sm btn-outline-light flex-fill" href="product.html?id=10">Дэлгэрэнгүй</a>
+                                        <button class="btn btn-sm btn-accent" data-add="10" title="Сагсанд нэмэх"><i class="bi bi-bag-plus"></i></button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- 6.2. Шинэ таб -->
+                <div class="tab-pane fade" id="t-new">
+                    <div class="row g-3 g-lg-4">
+
+                        <!-- Daily Tee — Хар -->
+                        <div class="col-6 col-md-4 col-lg-3 reveal">
+                            <div class="pcard">
+                                <a href="product.html?id=1" class="pimg"><span class="badge-new">ШИНЭ</span><img src="assets/img/p1.svg" alt="Daily Tee — Хар" loading="lazy"></a>
+                                <div class="pbody">
+                                    <small class="text-muted">Эрэгтэй</small>
+                                    <h3><a href="product.html?id=1">Daily Tee — Хар</a></h3>
+                                    <div class="price">99’000₮ </div>
+                                    <div class="d-flex gap-2 mt-2">
+                                        <a class="btn btn-sm btn-outline-light flex-fill" href="product.html?id=1">Дэлгэрэнгүй</a>
+                                        <button class="btn btn-sm btn-accent" data-add="1" title="Сагсанд нэмэх"><i class="bi bi-bag-plus"></i></button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Cargo өмд — Ногоон -->
+                        <div class="col-6 col-md-4 col-lg-3 reveal">
+                            <div class="pcard">
+                                <a href="product.html?id=5" class="pimg"><span class="badge-new">ШИНЭ</span><img src="assets/img/p5.svg" alt="Cargo өмд — Ногоон" loading="lazy"></a>
+                                <div class="pbody">
+                                    <small class="text-muted">Эрэгтэй</small>
+                                    <h3><a href="product.html?id=5">Cargo өмд — Ногоон</a></h3>
+                                    <div class="price">99’000₮ </div>
+                                    <div class="d-flex gap-2 mt-2">
+                                        <a class="btn btn-sm btn-outline-light flex-fill" href="product.html?id=5">Дэлгэрэнгүй</a>
+                                        <button class="btn btn-sm btn-accent" data-add="5" title="Сагсанд нэмэх"><i class="bi bi-bag-plus"></i></button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Нүүр Tee — Элсэн -->
+                        <div class="col-6 col-md-4 col-lg-3 reveal">
+                            <div class="pcard">
+                                <a href="product.html?id=7" class="pimg"><span class="badge-new">ШИНЭ</span><img src="assets/img/p7.svg" alt="Нүүр Tee — Элсэн" loading="lazy"></a>
+                                <div class="pbody">
+                                    <small class="text-muted">Эмэгтэй</small>
+                                    <h3><a href="product.html?id=7">Нүүр Tee — Элсэн</a></h3>
+                                    <div class="price">52’000₮ </div>
+                                    <div class="d-flex gap-2 mt-2">
+                                        <a class="btn btn-sm btn-outline-light flex-fill" href="product.html?id=7">Дэлгэрэнгүй</a>
+                                        <button class="btn btn-sm btn-accent" data-add="7" title="Сагсанд нэмэх"><i class="bi bi-bag-plus"></i></button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Oversize Hoodie — Сааралхавтгар -->
+                        <div class="col-6 col-md-4 col-lg-3 reveal">
+                            <div class="pcard">
+                                <a href="product.html?id=8" class="pimg"><span class="badge-new">ШИНЭ</span><img src="assets/img/p8.svg" alt="Oversize Hoodie — Сааралхавтгар" loading="lazy"></a>
+                                <div class="pbody">
+                                    <small class="text-muted">Эмэгтэй</small>
+                                    <h3><a href="product.html?id=8">Oversize Hoodie — Сааралхавтгар</a></h3>
+                                    <div class="price">199’000₮ </div>
+                                    <div class="d-flex gap-2 mt-2">
+                                        <a class="btn btn-sm btn-outline-light flex-fill" href="product.html?id=8">Дэлгэрэнгүй</a>
+                                        <button class="btn btn-sm btn-accent" data-add="8" title="Сагсанд нэмэх"><i class="bi bi-bag-plus"></i></button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Хүүхдийн Tee — Шар -->
+                        <div class="col-6 col-md-4 col-lg-3 reveal">
+                            <div class="pcard">
+                                <a href="product.html?id=11" class="pimg"><span class="badge-new">ШИНЭ</span><img src="assets/img/p11.svg" alt="Хүүхдийн Tee — Шар" loading="lazy"></a>
+                                <div class="pbody">
+                                    <small class="text-muted">Хүүхэд</small>
+                                    <h3><a href="product.html?id=11">Хүүхдийн Tee — Шар</a></h3>
+                                    <div class="price">35’000₮ </div>
+                                    <div class="d-flex gap-2 mt-2">
+                                        <a class="btn btn-sm btn-outline-light flex-fill" href="product.html?id=11">Дэлгэрэнгүй</a>
+                                        <button class="btn btn-sm btn-accent" data-add="11" title="Сагсанд нэмэх"><i class="bi bi-bag-plus"></i></button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Cap — Хар -->
+                        <div class="col-6 col-md-4 col-lg-3 reveal">
+                            <div class="pcard">
+                                <a href="product.html?id=14" class="pimg"><span class="badge-new">ШИНЭ</span><img src="assets/img/p14.svg" alt="Cap — Хар" loading="lazy"></a>
+                                <div class="pbody">
+                                    <small class="text-muted">Аксессуар</small>
+                                    <h3><a href="product.html?id=14">Cap — Хар</a></h3>
+                                    <div class="price">290’000₮ </div>
+                                    <div class="d-flex gap-2 mt-2">
+                                        <a class="btn btn-sm btn-outline-light flex-fill" href="product.html?id=14">Дэлгэрэнгүй</a>
+                                        <button class="btn btn-sm btn-accent" data-add="14" title="Сагсанд нэмэх"><i class="bi bi-bag-plus"></i></button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Cap — Элсэн -->
+                        <div class="col-6 col-md-4 col-lg-3 reveal">
+                            <div class="pcard">
+                                <a href="product.html?id=15" class="pimg"><span class="badge-new">ШИНЭ</span><img src="assets/img/p15.svg" alt="Cap — Элсэн" loading="lazy"></a>
+                                <div class="pbody">
+                                    <small class="text-muted">Аксессуар</small>
+                                    <h3><a href="product.html?id=15">Cap — Элсэн</a></h3>
+                                    <div class="price">29’000₮ </div>
+                                    <div class="d-flex gap-2 mt-2">
+                                        <a class="btn btn-sm btn-outline-light flex-fill" href="product.html?id=15">Дэлгэрэнгүй</a>
+                                        <button class="btn btn-sm btn-accent" data-add="15" title="Сагсанд нэмэх"><i class="bi bi-bag-plus"></i></button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Зимний Jacket — Хар -->
+                        <div class="col-6 col-md-4 col-lg-3 reveal">
+                            <div class="pcard">
+                                <a href="product.html?id=18" class="pimg"><span class="badge-new">ШИНЭ</span><img src="assets/img/p18.svg" alt="Зимний Jacket — Хар" loading="lazy"></a>
+                                <div class="pbody">
+                                    <small class="text-muted">Эрэгтэй</small>
+                                    <h3><a href="product.html?id=18">Зимний Jacket — Хар</a></h3>
+                                    <div class="price">259’000₮ </div>
+                                    <div class="d-flex gap-2 mt-2">
+                                        <a class="btn btn-sm btn-outline-light flex-fill" href="product.html?id=18">Дэлгэрэнгүй</a>
+                                        <button class="btn btn-sm btn-accent" data-add="18" title="Сагсанд нэмэх"><i class="bi bi-bag-plus"></i></button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- 6.3. Бестселлер таб -->
+                <div class="tab-pane fade show active" id="t-best">
+                    <div class="row g-3 g-lg-4">
+
+                        <!-- Daily Tee — Хар -->
+                        <div class="col-6 col-md-4 col-lg-3 reveal">
+                            <div class="pcard">
+                                <a href="product.html?id=1" class="pimg"><span class="badge-new">ШИНЭ</span><img src="assets/img/p1.svg" alt="Daily Tee — Хар" loading="lazy"></a>
+                                <div class="pbody">
+                                    <small class="text-muted">Эрэгтэй</small>
+                                    <h3><a href="product.html?id=1">Daily Tee — Хар</a></h3>
+                                    <div class="price">99’000₮ </div>
+                                    <div class="d-flex gap-2 mt-2">
+                                        <a class="btn btn-sm btn-outline-light flex-fill" href="product.html?id=1">Дэлгэрэнгүй</a>
+                                        <button class="btn btn-sm btn-accent" data-add="1" title="Сагсанд нэмэх"><i class="bi bi-bag-plus"></i></button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Daily Tee — Цагаан -->
+                        <div class="col-6 col-md-4 col-lg-3 reveal">
+                            <div class="pcard">
+                                <a href="product.html?id=2" class="pimg"><img src="assets/img/p2.svg" alt="Daily Tee — Цагаан" loading="lazy"></a>
+                                <div class="pbody">
+                                    <small class="text-muted">Эрэгтэй</small>
+                                    <h3><a href="product.html?id=2">Daily Tee — Цагаан</a></h3>
+                                    <div class="price">99’000₮ </div>
+                                    <div class="d-flex gap-2 mt-2">
+                                        <a class="btn btn-sm btn-outline-light flex-fill" href="product.html?id=2">Дэлгэрэнгүй</a>
+                                        <button class="btn btn-sm btn-accent" data-add="2" title="Сагсанд нэмэх"><i class="bi bi-bag-plus"></i></button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Хөдөлгөөнт Hoodie -->
+                        <div class="col-6 col-md-4 col-lg-3 reveal">
+                            <div class="pcard">
+                                <a href="product.html?id=3" class="pimg"><img src="assets/img/p3.svg" alt="Хөдөлгөөнт Hoodie" loading="lazy"></a>
+                                <div class="pbody">
+                                    <small class="text-muted">Эрэгтэй</small>
+                                    <h3><a href="product.html?id=3">Хөдөлгөөнт Hoodie</a></h3>
+                                    <div class="price">129’000₮ </div>
+                                    <div class="d-flex gap-2 mt-2">
+                                        <a class="btn btn-sm btn-outline-light flex-fill" href="product.html?id=3">Дэлгэрэнгүй</a>
+                                        <button class="btn btn-sm btn-accent" data-add="3" title="Сагсанд нэмэх"><i class="bi bi-bag-plus"></i></button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Oversize Hoodie — Сааралхавтгар -->
+                        <div class="col-6 col-md-4 col-lg-3 reveal">
+                            <div class="pcard">
+                                <a href="product.html?id=8" class="pimg"><span class="badge-new">ШИНЭ</span><img src="assets/img/p8.svg" alt="Oversize Hoodie — Сааралхавтгар" loading="lazy"></a>
+                                <div class="pbody">
+                                    <small class="text-muted">Эмэгтэй</small>
+                                    <h3><a href="product.html?id=8">Oversize Hoodie — Сааралхавтгар</a></h3>
+                                    <div class="price">199’000₮ </div>
+                                    <div class="d-flex gap-2 mt-2">
+                                        <a class="btn btn-sm btn-outline-light flex-fill" href="product.html?id=8">Дэлгэрэнгүй</a>
+                                        <button class="btn btn-sm btn-accent" data-add="8" title="Сагсанд нэмэх"><i class="bi bi-bag-plus"></i></button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Wide өмд — Хар -->
+                        <div class="col-6 col-md-4 col-lg-3 reveal">
+                            <div class="pcard">
+                                <a href="product.html?id=10" class="pimg"><img src="assets/img/p10.svg" alt="Wide өмд — Хар" loading="lazy"></a>
+                                <div class="pbody">
+                                    <small class="text-muted">Эмэгтэй</small>
+                                    <h3><a href="product.html?id=10">Wide өмд — Хар</a></h3>
+                                    <div class="price">95’900₮ </div>
+                                    <div class="d-flex gap-2 mt-2">
+                                        <a class="btn btn-sm btn-outline-light flex-fill" href="product.html?id=10">Дэлгэрэнгүй</a>
+                                        <button class="btn btn-sm btn-accent" data-add="10" title="Сагсанд нэмэх"><i class="bi bi-bag-plus"></i></button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Хүүхдийн Hoodie — Цэнхэр -->
+                        <div class="col-6 col-md-4 col-lg-3 reveal">
+                            <div class="pcard">
+                                <a href="product.html?id=12" class="pimg"><img src="assets/img/p12.svg" alt="Хүүхдийн Hoodie — Цэнхэр" loading="lazy"></a>
+                                <div class="pbody">
+                                    <small class="text-muted">Хүүхэд</small>
+                                    <h3><a href="product.html?id=12">Хүүхдийн Hoodie — Цэнхэр</a></h3>
+                                    <div class="price">699’999₮ </div>
+                                    <div class="d-flex gap-2 mt-2">
+                                        <a class="btn btn-sm btn-outline-light flex-fill" href="product.html?id=12">Дэлгэрэнгүй</a>
+                                        <button class="btn btn-sm btn-accent" data-add="12" title="Сагсанд нэмэх"><i class="bi bi-bag-plus"></i></button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Cap — Хар -->
+                        <div class="col-6 col-md-4 col-lg-3 reveal">
+                            <div class="pcard">
+                                <a href="product.html?id=14" class="pimg"><span class="badge-new">ШИНЭ</span><img src="assets/img/p14.svg" alt="Cap — Хар" loading="lazy"></a>
+                                <div class="pbody">
+                                    <small class="text-muted">Аксессуар</small>
+                                    <h3><a href="product.html?id=14">Cap — Хар</a></h3>
+                                    <div class="price">290’000₮ </div>
+                                    <div class="d-flex gap-2 mt-2">
+                                        <a class="btn btn-sm btn-outline-light flex-fill" href="product.html?id=14">Дэлгэрэнгүй</a>
+                                        <button class="btn btn-sm btn-accent" data-add="14" title="Сагсанд нэмэх"><i class="bi bi-bag-plus"></i></button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Өдөр тутмын цүнх -->
+                        <div class="col-6 col-md-4 col-lg-3 reveal">
+                            <div class="pcard">
+                                <a href="product.html?id=16" class="pimg"><img src="assets/img/p16.svg" alt="Өдөр тутмын цүнх" loading="lazy"></a>
+                                <div class="pbody">
+                                    <small class="text-muted">Аксессуар</small>
+                                    <h3><a href="product.html?id=16">Өдөр тутмын цүнх</a></h3>
+                                    <div class="price">690’000₮ </div>
+                                    <div class="d-flex gap-2 mt-2">
+                                        <a class="btn btn-sm btn-outline-light flex-fill" href="product.html?id=16">Дэлгэрэнгүй</a>
+                                        <button class="btn btn-sm btn-accent" data-add="16" title="Сагсанд нэмэх"><i class="bi bi-bag-plus"></i></button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="text-center mt-4"><a href="products.html" class="btn btn-outline-light">Бүх барааг үзэх <i class="bi bi-arrow-right"></i></a></div>
+        </section>
+
+        <!-- 7. Тоон үзүүлэлт -->
+        <section class="stats">
+            <div class="container-xl">
+                <div class="row text-center g-4">
+                    <div class="col-6 col-md-3"><div class="num" data-count="12000">0</div><div class="text-muted">Сэтгэл хангалуун худалдан авагч</div></div>
+                    <div class="col-6 col-md-3"><div class="num" data-count="3">0</div><div class="text-muted">Салбар дэлгүүр</div></div>
+                    <div class="col-6 col-md-3"><div class="num" data-count="150">0</div><div class="text-muted">Загварын төрөл</div></div>
+                    <div class="col-6 col-md-3"><div class="num" data-count="5">0</div><div class="text-muted">Жилийн туршлага</div></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 8. 2026 цуглуулгын видео -->
+        <section class="container-xl py-5">
+            <div class="row align-items-center g-4">
+
+                <div class="col-lg-6 reveal">
+                    <h2 class="sec-title text-start">2026 цуглуулгын богино видео</h2>
+                    <p class="text-muted">Манай шинэ цуглуулгын танилцуулга видео болон брэндийн дууг “Видео / Дуу” хуудаснаас бүрэн үзэж сонсоорой.</p>
+                    <a href="media.html" class="btn btn-outline-light">Видео үзэх <i class="bi bi-play-circle"></i></a>
+                </div>
+
+                <div class="col-lg-6 reveal">
+                    <video class="w-100 rounded-4 border-subtle" controls muted loop poster="assets/img/p3.svg"><source src="assets/video/promo.mp4" type="video/mp4"></video>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- 9. Сүүлийн мэдээ -->
+        <section class="container-xl py-5">
+            <h2 class="sec-title reveal">Сүүлийн мэдээ</h2>
+            <div class="row g-4">
+
+                <div class="col-md-4 reveal">
+                    <article class="ncard">
+                        <div class="nthumb"><i class="bi bi-newspaper"></i></div>
+                        <small class="text-muted">2026.11.20</small>
+                        <h3>2026 өвлийн цуглуулга худалдаанд гарлаа</h3>
+                        <p>Монголын хүйтэнд зориулж бүтээсэн шинэ цуглуулга өнөөдөр бүх салбарт худалдаанд гарлаа.</p>
+                        <a href="news1.html" class="more">Дэлгэрэнгүй унших <i class="bi bi-arrow-right"></i></a>
+                    </article>
+                </div>
+
+                <div class="col-md-4 reveal">
+                    <article class="ncard">
+                        <div class="nthumb"><i class="bi bi-newspaper"></i></div>
+                        <small class="text-muted">2026.11.05</small>
+                        <h3>Шинэ салбар Улсын их дэлгүүрийн ойролцоо нээгдлээ</h3>
+                        <p>ARVAI-ийн гуравдахь салбар хотын төвд үйлчилгээгээ эхэллээ.</p>
+                        <a href="news2.html" class="more">Дэлгэрэнгүй унших <i class="bi bi-arrow-right"></i></a>
+                    </article>
+                </div>
+
+                <div class="col-md-4 reveal">
+                    <article class="ncard">
+                        <div class="nthumb"><i class="bi bi-newspaper"></i></div>
+                        <small class="text-muted">2026.10.18</small>
+                        <h3>Хувцасаа зөв арчлах 5 зөвлөгөө</h3>
+                        <p>Таны дуртай хувцас илүү удаан хадгалагдахын тулд дараах энгийн дүрмийг баримтлаарай.</p>
+                        <a href="news3.html" class="more">Дэлгэрэнгүй унших <i class="bi bi-arrow-right"></i></a>
+                    </article>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- 10. Footer -->
+    <footer class="site-footer">
+        <div class="container-xl">
+            <div class="row g-4">
+
+                <div class="col-lg-4">
+                    <div class="brand mb-2"><img src="assets/img/logo.png" width="34" height="34" alt=""> ARVAI</div>
+                    <p class="text-muted">Өдөр тутмын, анхааралтай оёсон хувцас. Монголын цаг уурт зориулсан чанартай даавуу.</p>
+
+                    <div class="fbbox mt-2">
+                        <div class="fbname"><i class="bi bi-facebook"></i> ARVAI</div>
+                        <div class="fbcount"><span id="fbCount">1,248</span> хүн таалагдсан</div>
+                        <button id="fbLike" class="fblike" type="button" data-url="https://www.facebook.com/profile.php?id=61577259347179">
+                            <i class="bi bi-hand-thumbs-up-fill"></i> <span>Таалагдлаа</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="col-6 col-lg-2">
+                    <h6>Дэлгүүр</h6>
+                    <ul class="list-unstyled flist">
+                        <li><a href="men.html">Эрэгтэй</a></li>
+                        <li><a href="women.html">Эмэгтэй</a></li>
+                        <li><a href="kids.html">Хүүхэд</a></li>
+                        <li><a href="accessories.html">Аксессуар</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-6 col-lg-2">
+                    <h6>Цэс</h6>
+                    <ul class="list-unstyled flist">
+                        <li><a href="new.html">Шинэ</a></li>
+                        <li><a href="bestseller.html">Бестселлер</a></li>
+                        <li><a href="sale.html">Хямдрал</a></li>
+                        <li><a href="news.html">Мэдээ</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-4">
+                    <h6>Холбоо барих</h6>
+                    <ul class="list-unstyled flist">
+                        <li><i class="bi bi-geo-alt"></i> Улаанбаатар, Сүхбаатар дүүрэг</li>
+                        <li><i class="bi bi-telephone"></i> +976 9911-1111</li>
+                        <li><i class="bi bi-envelope"></i> hello@arvai.mn</li>
+                        <li><i class="bi bi-clock"></i> Өдөр бүр 10:00 – 21:00</li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <div class="copy">© <span id="year">2026</span> ARVAI. Сургалтын бие даалтын төсөл — бүх зураг, лого оригинал.</div>
+        </div>
+    </footer>
+
+    <!-- 11. Дээш гүйлгэх товч -->
+    <button id="toTop" aria-label="Дээш"><i class="bi bi-arrow-up"></i></button>
+
+    <!-- 12. JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/data.js"></script>
+    <script src="assets/js/main.js"></script>
+
+</body>
+</html>

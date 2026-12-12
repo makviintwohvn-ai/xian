@@ -1,0 +1,222 @@
+const PRODUCTS = [
+ {
+  "id": 1,
+  "name": "Daily Tee — Хар",
+  "cat": "men",
+  "catName": "Эрэгтэй",
+  "type": "tee",
+  "color": "#1c1c20",
+  "price": 49000,
+  "old": 0,
+  "tags": "best new"
+ },
+ {
+  "id": 2,
+  "name": "Daily Tee — Цагаан",
+  "cat": "men",
+  "catName": "Эрэгтэй",
+  "type": "tee",
+  "color": "#e9e6df",
+  "price": 49000,
+  "old": 0,
+  "tags": "best"
+ },
+ {
+  "id": 3,
+  "name": "Хөдөлгөөнт Hoodie",
+  "cat": "men",
+  "catName": "Эрэгтэй",
+  "type": "hoodie",
+  "color": "#2b3a55",
+  "price": 129000,
+  "old": 0,
+  "tags": "best"
+ },
+ {
+  "id": 4,
+  "name": "Кашмир Hoodie — Нүүрстөрөгч",
+  "cat": "men",
+  "catName": "Эрэгтэй",
+  "type": "hoodie",
+  "color": "#3a3a3f",
+  "price": 149000,
+  "old": 179000,
+  "tags": "sale"
+ },
+ {
+  "id": 5,
+  "name": "Cargo өмд — Ногоон",
+  "cat": "men",
+  "catName": "Эрэгтэй",
+  "type": "pants",
+  "color": "#4b5a3c",
+  "price": 99000,
+  "old": 0,
+  "tags": "new"
+ },
+ {
+  "id": 6,
+  "name": "Straight өмд — Хар",
+  "cat": "men",
+  "catName": "Эрэгтэй",
+  "type": "pants",
+  "color": "#17171a",
+  "price": 89000,
+  "old": 109000,
+  "tags": "sale"
+ },
+ {
+  "id": 7,
+  "name": "Нүүр Tee — Элсэн",
+  "cat": "women",
+  "catName": "Эмэгтэй",
+  "type": "tee",
+  "color": "#c9b79c",
+  "price": 52000,
+  "old": 0,
+  "tags": "new"
+ },
+ {
+  "id": 8,
+  "name": "Oversize Hoodie — Сааралхавтгар",
+  "cat": "women",
+  "catName": "Эмэгтэй",
+  "type": "hoodie",
+  "color": "#8a8f99",
+  "price": 135000,
+  "old": 0,
+  "tags": "best new"
+ },
+ {
+  "id": 9,
+  "name": "Хөнгөн Jacket — Улаан хүрэн",
+  "cat": "women",
+  "catName": "Эмэгтэй",
+  "type": "jacket",
+  "color": "#7a2e2e",
+  "price": 189000,
+  "old": 229000,
+  "tags": "sale"
+ },
+ {
+  "id": 10,
+  "name": "Wide өмд — Хар",
+  "cat": "women",
+  "catName": "Эмэгтэй",
+  "type": "pants",
+  "color": "#202024",
+  "price": 95000,
+  "old": 0,
+  "tags": "best"
+ },
+ {
+  "id": 11,
+  "name": "Хүүхдийн Tee — Шар",
+  "cat": "kids",
+  "catName": "Хүүхэд",
+  "type": "tee",
+  "color": "#e0b341",
+  "price": 35000,
+  "old": 0,
+  "tags": "new"
+ },
+ {
+  "id": 12,
+  "name": "Хүүхдийн Hoodie — Цэнхэр",
+  "cat": "kids",
+  "catName": "Хүүхэд",
+  "type": "hoodie",
+  "color": "#3f6fb5",
+  "price": 79000,
+  "old": 0,
+  "tags": "best"
+ },
+ {
+  "id": 13,
+  "name": "Хүүхдийн өмд — Хар",
+  "cat": "kids",
+  "catName": "Хүүхэд",
+  "type": "pants",
+  "color": "#1d1d21",
+  "price": 59000,
+  "old": 69000,
+  "tags": "sale"
+ },
+ {
+  "id": 14,
+  "name": "Cap — Хар",
+  "cat": "acc",
+  "catName": "Аксессуар",
+  "type": "cap",
+  "color": "#18181b",
+  "price": 29000,
+  "old": 0,
+  "tags": "best new"
+ },
+ {
+  "id": 15,
+  "name": "Cap — Элсэн",
+  "cat": "acc",
+  "catName": "Аксессуар",
+  "type": "cap",
+  "color": "#bfa985",
+  "price": 29000,
+  "old": 0,
+  "tags": "new"
+ },
+ {
+  "id": 16,
+  "name": "Өдөр тутмын цүнх",
+  "cat": "acc",
+  "catName": "Аксессуар",
+  "type": "bag",
+  "color": "#2c2c31",
+  "price": 69000,
+  "old": 0,
+  "tags": "best"
+ },
+ {
+  "id": 17,
+  "name": "Tote цүнх — Цагаан",
+  "cat": "acc",
+  "catName": "Аксессуар",
+  "type": "bag",
+  "color": "#e6e2d8",
+  "price": 39000,
+  "old": 49000,
+  "tags": "sale"
+ },
+ {
+  "id": 18,
+  "name": "Зимний Jacket — Хар",
+  "cat": "men",
+  "catName": "Эрэгтэй",
+  "type": "jacket",
+  "color": "#141416",
+  "price": 259000,
+  "old": 0,
+  "tags": "new"
+ },
+ {
+  "id": 19,
+  "name": "Шинэ улирлын Tee — Ногоон",
+  "cat": "women",
+  "catName": "Эмэгтэй",
+  "type": "tee",
+  "color": "#5c7a63",
+  "price": 52000,
+  "old": 0,
+  "tags": "new"
+ },
+ {
+  "id": 20,
+  "name": "Хүүхдийн Jacket — Улаан",
+  "cat": "kids",
+  "catName": "Хүүхэд",
+  "type": "jacket",
+  "color": "#b53b3b",
+  "price": 99000,
+  "old": 119000,
+  "tags": "sale"
+ }
+];
