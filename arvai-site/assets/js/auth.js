@@ -50,7 +50,7 @@
     });
   }
 
-  // Нэвтрэх форм болон гарах товч
+  // nevtreh form garh hesg 
   const login = document.getElementById("loginForm");
   if (login) {
     const sess = store.get("arvai_session", null);
@@ -79,7 +79,7 @@
 
     login.addEventListener("submit", e => {
       e.preventDefault();
-      // Ямар ч мэдээллээр нэвтэрнэ (хоосон байсан ч болно)
+      // hussen medeelle orulj nevtrc bln 
       const v = lEmail.value.trim();
       const name = v ? v.split("@")[0] : "Зочин";
 

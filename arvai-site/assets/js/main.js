@@ -1,4 +1,4 @@
-// ===== Storage helpers =====
+//  storage
 const store = {
   get(k, d) {
     try {
@@ -17,7 +17,7 @@ const store = {
 
 const fmt = n => n.toLocaleString("en-US").replace(/,/g, "’") + "₮";
 
-// ===== Today's date + live clock (Mongolian) =====
+//  on sar
 (function () {
   const days = ["Ням", "Даваа", "Мягмар", "Лхагва", "Пүрэв", "Баасан", "Бямба"];
   const el = document.getElementById("today");
@@ -41,7 +41,7 @@ const fmt = n => n.toLocaleString("en-US").replace(/,/g, "’") + "₮";
   if (y) y.textContent = new Date().getFullYear();
 })();
 
-// ===== Mobile menu =====
+// mobile menu 
 const mt = document.getElementById("menuToggle");
 if (mt) {
   mt.addEventListener("click", () => {
@@ -49,7 +49,7 @@ if (mt) {
   });
 }
 
-// ===== Cart =====
+// cart
 const cart = {
   all() {
     return store.get("arvai_cart", []);
@@ -90,14 +90,14 @@ document.addEventListener("click", e => {
   }
 });
 
-// ===== Auth state in header =====
+// Auth state in header
 (function () {
   const u = store.get("arvai_session", null);
   const n = document.getElementById("userName");
   if (u && n) n.textContent = u.name;
 })();
 
-// ===== Scroll reveal =====
+// Scroll 
 const io = new IntersectionObserver(es => {
   es.forEach(e => {
     if (e.isIntersecting) {
@@ -109,7 +109,7 @@ const io = new IntersectionObserver(es => {
 
 document.querySelectorAll(".reveal").forEach(el => io.observe(el));
 
-// ===== Counters =====
+//Counter
 const co = new IntersectionObserver(es => {
   es.forEach(e => {
     if (!e.isIntersecting) return;
@@ -130,12 +130,12 @@ const co = new IntersectionObserver(es => {
 
 document.querySelectorAll("[data-count]").forEach(el => co.observe(el));
 
-// ===== Typing effect on hero =====
+// Typing effect on hero 
 (function () {
   const el = document.getElementById("typed");
   if (!el) return;
 
-  const words = ["өдөр тутмын хувцас оёдог", "анхааралтай бүтээдэг", "монгол цаг уурт зориулдаг"];
+  const words = ["өдөр тутмын хувцас оёдог", "хамгийн чанартайг ", "монголын цаг уурт зориулж бүтээдэг😊"];
   let w = 0;
   let i = 0;
   let del = false;
@@ -159,7 +159,7 @@ document.querySelectorAll("[data-count]").forEach(el => co.observe(el));
   })();
 })();
 
-// ===== Falling snow (light, decorative) =====
+// tsas
 (function () {
   if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
 
@@ -176,12 +176,12 @@ document.querySelectorAll("[data-count]").forEach(el => co.observe(el));
   }, 700);
 })();
 
-// ===== Back to top =====
+// Back to top 
 const tt = document.getElementById("toTop");
 addEventListener("scroll", () => tt.classList.toggle("show", scrollY > 400));
 tt.addEventListener("click", () => scrollTo({ top: 0, behavior: "smooth" }));
 
-// ===== Contact form =====
+// sanal huselt yvulah hesg
 const cf = document.getElementById("contactForm");
 if (cf) {
   cf.addEventListener("submit", e => {
@@ -196,7 +196,7 @@ if (cf) {
   });
 }
 
-// ===== Facebook-style Like (simulated, saved in localStorage) =====
+// fb style like 
 (function () {
   const btn = document.getElementById("fbLike");
   const cnt = document.getElementById("fbCount");
@@ -218,7 +218,7 @@ if (cf) {
     btn.classList.remove("pop");
     void btn.offsetWidth;
     if (liked) btn.classList.add("pop");
-    if (liked) window.open(btn.dataset.url, "_blank", "noopener"); // Facebook хуудас руу очно
+    if (liked) window.open(btn.dataset.url, "_blank", "noopener"); // fb page ru orn 
   });
 
   paint();

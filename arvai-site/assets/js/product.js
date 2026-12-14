@@ -19,7 +19,9 @@
       <small class="text-muted">${p.catName}</small>
       <h2 class="fw-bold mt-1">${p.name}</h2>
       <div class="fs-3 price my-3">${fmt(p.price)} ${old}</div>
-      <p class="text-muted">Өдөр тутмын өмсгөлд зориулсан, чанартай даавуугаар нямбай оёсон бүтээгдэхүүн. Хөнгөн, эвтэйхэн, олон удаа угаахад хэвээрээ үлдэнэ.</p>
+      <p class="text-muted">Өдөр тутмын өмсгөлд зориулсан, 
+      чанартай даавуугаар нямбай оёсон бүтээгдэхүүн.
+       Хөнгөн, эвтэйхэн, олон удаа угаахад хэвээрээ үлдэнэ.</p>
       <ul class="text-muted">
         <li>Материал: 100% хөвөн / хосолмол даавуу</li>
         <li>Угаалга: 30°C, дотор нь эргүүлж угаана</li>
@@ -31,7 +33,8 @@
           ${sizes.map((s, i) => `<button class="size-btn ${i === 0 ? "active" : ""}">${s}</button>`).join("")}
         </div>
       </div>
-      <button id="addBtn" class="btn btn-accent btn-lg"><i class="bi bi-bag-plus"></i> Сагсанд нэмэх</button>
+      <button id="addBtn" class="btn btn-accent btn-lg">
+      <i class="bi bi-bag-plus"></i> Сагсанд нэмэх</button>
       <a href="cart.html" class="btn btn-outline-light btn-lg ms-2">Сагс үзэх</a>
     </div>
   `;
