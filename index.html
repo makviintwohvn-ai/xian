@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="mn">
 <head>
-  <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Playlist</title>
   <link rel="stylesheet" href="algoritmb2.css">
 </head>
@@ -25,41 +25,41 @@
   <script>
     // 
     const playlist = [
-      { name: "LAST CHRISTMAS", seconds: 0, file:"lastchristmas.mp4"},
-      { name: "Jingle Bells", seconds: 0, file:"jingle.mp3"},
-      { name: "Snow Man", seconds: 0, file:"snowman.mp4"},
-      { name: "Rihanna - Diamonds", seconds: 0, file:"rihanna-diamonds.mp4"},
-      { name: "HAPPY U year", seconds: 0, file:"nenebould.mp4"},
+      { name: "LAST CHRISTMAS", seconds: 6*60+38, file:"lastchristmas.mp4"},
+      { name: "Jingle Bells", seconds: 1*60+45, file:"jingle.mp3"},
+      { name: "Snow Man", seconds: 2*60+52, file:"snowman.mp4"},
+      { name: "Rihanna - Diamonds", seconds: 3*60+45, file:"rihanna-diamonds.mp4"},
+      { name: "HAPPY U year", seconds: 3*60+15, file:"nenebould.mp4"},
     ];
 
-    // let: одоо тоглож буй дууны дугаар өөрчлөгдөнө
+    // orhod hed deh duunas ehlehig zaana vvrin dugar 0 ehldg tul 0buyu hmgin ehni 1r duunas ehlvvlj baiga 
     let currentIndex = 0;
     const player=document.getElementById("playerr");
 
-    // Секундийг "м:сс" хэлбэрт хөрвүүлнэ
+    // orulsn toog minut sec blgj oln
     function formatTime(totalSeconds) {
-      const minutes = Math.floor(totalSeconds / 60);
-      const seconds = totalSeconds % 60;
-      return minutes + ":" + (seconds < 10 ? "0" + seconds : seconds);
+      const minutes = Math.floor(totalSeconds / 60); //minutig oln
+      const seconds = totalSeconds % 60;  //sec olno
+      return minutes + ":" + (seconds < 10 ? "0" + seconds : seconds); //ene 2riig niilvleh ba sec 10 baga bl urdn 0 avn
     }
 
     // for in ashglaj odogin duug haruulna
     function showSong(index) {
-      const song = playlist[index];
+      const song = playlist[index];  //index dugarta duug song hadgalj bn 
       const labels = { name: "Нэр", seconds: "Хугацаа" };
 
-      document.getElementById("now").textContent = (index + 1) + ". " + song.name;
+      document.getElementById("now").textContent = (index + 1) + ". " + song.name; //text nmne 1ehlvlxin tuld +1
 
       let html = "";
       for (const key in song) {
-        if (!(key in labels)) continue;
-        let value = song[key];
+        if (!(key in labels)) continue;  //key tvlhvvr n baiga esxiig shalgana 
+        let value = song[key];  //
         if (key === "seconds") {
           value = formatTime(value);
         }
         html += "<p>" + labels[key] + ": " + value + "</p>";
       }
-      document.getElementById("details").innerHTML = html;
+      document.getElementById("details").innerHTML = html; 
     }
 
     //for ashiglan duunii jagsaalt haruulna
