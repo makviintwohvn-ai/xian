@@ -183,7 +183,7 @@ const PRODUCTS = [
   "type": "bag",
   "color": "#e6e2d8",
   "price": 4500000,
-  "old": 49000000,
+  "old": 4900000,
   "tags": "sale"
  },
  {
